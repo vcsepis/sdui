@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+@layer base {
+  * {
+    @apply border-gray-200;
+  }
+
+  body {
+    @apply bg-white text-gray-900 antialiased;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Custom gradient backgrounds */
+.gradient-radial {
+  background: radial-gradient(circle at 50% 0%, rgba(14, 165, 233, 0.15), transparent 50%),
+              radial-gradient(circle at 80% 80%, rgba(217, 70, 239, 0.1), transparent 50%);
+}
+
+.gradient-mesh {
+  background:
+    linear-gradient(135deg, rgba(14, 165, 233, 0.05) 0%, transparent 50%),
+    linear-gradient(225deg, rgba(217, 70, 239, 0.05) 0%, transparent 50%),
+    linear-gradient(315deg, rgba(14, 165, 233, 0.03) 0%, transparent 50%);
+}
